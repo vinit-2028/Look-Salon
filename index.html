@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Look Salon | Premium Grooming & Luxury Barber Lounge</title>
+
+    <meta name="description"
+        content="Look Salon - Luxury men's grooming, haircuts, precision beard styling, and premium facials in Yedenipani, Sangli. Book your appointment via WhatsApp.">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME FOR ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND BLURS FOR LUXURY GLOW -->
+    <div class="glow-container">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="ls_logo.png" alt="Look Salon Logo">
+                <div class="logo-text">
+                    <span class="brand-name">LOOK SALON</span>
+                    <span class="brand-tagline">Look Smart</span>
+                </div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About Us</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#booking">Book Now</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#booking" class="nav-btn">
+                <span>Appointment Book Kara</span>
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#services">Services (आमच्या सेवा)</a>
+        <a href="#about">About Us (आमच्याबद्दल)</a>
+        <a href="#gallery">Gallery (फोटो गॅलरी)</a>
+        <a href="#booking">Book Now (बुक करा)</a>
+        <a href="#contact">Contact (संपर्क)</a>
+        <a href="#booking" class="mobile-btn">
+            WhatsApp var Book Kara <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge">
+                    <i class="fa-solid fa-gem"></i> Premium Salon for Men
+                </div>
+                <h1>Mast Disa. <br><span class="accent-text">Rubabdar Vha!</span></h1>
+                <p>
+                    Yeode-Nipani (Sangli) madhil saglyat bhari salon! Haircut, beard style ani hair spa sathi ekda nakki bhet dya.
+                    <br><strong>(Sangli's finest grooming lounge for haircuts, beard styling & head massage.)</strong>
+                </p>
+                <div class="hero-actions">
+                    <a href="#booking" class="btn-primary">
+                        <span>Book Kara (Book Now)</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn-secondary">Services Paha</a>
+                </div>
+                <div class="hero-stats-brief">
+                    <div class="stat-brief-item">
+                        <span class="stat-num">4.9</span>
+                        <span class="stat-label">★ Rating</span>
+                    </div>
+                    <div class="stat-brief-divider"></div>
+                    <div class="stat-brief-item">
+                        <span class="stat-num">500+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-img-card">
+                    <div class="card-glow"></div>
+                    <span class="card-brand">EST. 2022</span>
+                    <h3>Luxury Salon Experience</h3>
+                    <p>Ekdum kadak quality ani best service.</p>
+                </div>
+                <div class="floating-tag tag-top">
+                    <span class="tag-icon"><i class="fa-solid fa-award"></i></span>
+                    <div class="tag-info">
+                        <strong>No. 1 Salon</strong>
+                        <span>Sangli Area</span>
+                    </div>
+                </div>
+                <div class="floating-tag tag-bottom">
+                    <span class="tag-icon"><i class="fa-solid fa-clock"></i></span>
+                    <div class="tag-info">
+                        <strong>Daily Open</strong>
+                        <span>Sakaley 9 to Ratrey 9</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#services" aria-label="Scroll Down">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <!-- KEY STATS SECTION -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-scissors"></i></div>
+                <h2 class="counter" data-target="4">0</h2>
+                <span class="plus-sign">+</span>
+                <p>Varshancha Anubhav (4+ Years Exp)</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                <h2 class="counter" data-target="500">0</h2>
+                <span class="plus-sign">+</span>
+                <p>Happy Customers</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+                <h2>4.9</h2>
+                <span class="plus-sign">★</span>
+                <p>Google Rating</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-spray-can-sparkles"></i></div>
+                <h2>100%</h2>
+                <p>Branded Products</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES CATALOG SECTION -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Khas Tumchya Sathi</span>
+                <h2 class="section-title">Amchya Services (Our Services)</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="services-tabs">
+                <button class="tab-btn active" data-tab="all">Sagle (All)</button>
+                <button class="tab-btn" data-tab="hair">Haircut (केस कापणे)</button>
+                <button class="tab-btn" data-tab="beard">Beard / Shave (दाढी)</button>
+                <button class="tab-btn" data-tab="spa">Hair Spa & Massage</button>
+            </div>
+
+            <div class="services-container">
+                <!-- SERVICE ITEM 1 -->
+                <div class="service-item" data-category="hair">
+                    <div class="service-info">
+                        <div class="service-title-price">
+                            <h3>Haircut & Style (केस कापणे)</h3>
+                            <span class="service-price">₹300</span>
+                        </div>
+                        <p class="service-desc">Chehryala match hoil asa haircut, wash, blow-dry ani styling sathi.</p>
+                    </div>
+                </div>
+
+                <!-- SERVICE ITEM 2 -->
+                <div class="service-item" data-category="beard">
+                    <div class="service-info">
+                        <div class="service-title-price">
+                            <h3>Royal Beard Trim & Massage (दाढी शेप)</h3>
+                            <span class="service-price">₹200</span>
+                        </div>
+                        <p class="service-desc">Beard la perfect shape dene, oil treatment ani hot towel massage sathi.</p>
+                    </div>
+                </div>
+
+                <!-- SERVICE ITEM 3 -->
+                <div class="service-item" data-category="spa">
+                    <div class="service-info">
+                        <div class="service-title-price">
+                            <h3>Luxury Hair Spa (कोंडा कमी करणे)</h3>
+                            <span class="service-price">₹600</span>
+                        </div>
+                        <p class="service-desc">Konda (dandruff) clean karne, hair growth treatment ani head massage sathi.</p>
+                    </div>
+                </div>
+
+                <!-- SERVICE ITEM 4 -->
+                <div class="service-item" data-category="spa">
+                    <div class="service-info">
+                        <div class="service-title-price">
+                            <h3>Facial & Face Glow (चेहऱ्याचा मसाज)</h3>
+                            <span class="service-price">₹500</span>
+                        </div>
+                        <p class="service-desc">Skin deep clean karne, blackheads kadhney ani skin soft & bright sathi.</p>
+                    </div>
+                </div>
+
+                <!-- SERVICE ITEM 5 -->
+                <div class="service-item" data-category="hair">
+                    <div class="service-info">
+                        <div class="service-title-price">
+                            <h3>Hair Color & Dye (कलर करणे)</h3>
+                            <span class="service-price">₹799</span>
+                        </div>
+                        <p class="service-desc">Safe color treatment, gray hair black sathi premium ammonia-free colors.</p>
+                    </div>
+                </div>
+
+                <!-- SERVICE ITEM 6 -->
+                <div class="service-item" data-category="spa">
+                    <div class="service-info">
+                        <div class="service-title-price">
+                            <h3>Full Royal Grooming Package</h3>
+                            <span class="service-price">₹1200</span>
+                        </div>
+                        <p class="service-desc">Sagley ekach thikani: Haircut + Beard Spa + Hair Spa + Face Massage.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container about-grid">
+            <div class="about-visual">
+                <div class="about-image-wrapper">
+                    <div class="experience-badge">
+                        <h3>4+</h3>
+                        <p>Varshancha Vishwas</p>
+                    </div>
+                    <div class="about-card-glow"></div>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-subtitle">Amchi Story</span>
+                <h2 class="section-title">Fakt Haircut Nahi, Ekdum Premium Vibe!</h2>
+                <div class="header-line left-align"></div>
+                <p>
+                    Look Salon madhe aamhi tumhala ek custom and attractive look deto. Amche stylists professional ahet ani changle brands che products vapartat.
+                </p>
+                <p>
+                    Tumchya skin ani hair chi full care gheney hi aamchi guarantee ahe.
+                </p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <span class="feature-icon"><i class="fa-solid fa-circle-check"></i></span>
+                        <div class="feature-text">
+                            <h4>Experienced Stylists</h4>
+                            <p>Trend nusar sagle best hair designs mahit aslele designers.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon"><i class="fa-solid fa-circle-check"></i></span>
+                        <div class="feature-text">
+                            <h4>Branded Products</h4>
+                            <p>Safe treatment sathi branded hair wax, shampoo ani gels.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK/GALLERY SECTION -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Real Work</span>
+                <h2 class="section-title">Amche Photos (Gallery)</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="gallery-1.jpg" alt="Trendy Men's Haircut at Look Salon">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Hair Style</span>
+                        <h4>Modern Fade</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery-2.jpg" alt="Sharp Beard Styling and Grooming">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Beard Design</span>
+                        <h4>Perfect Shape</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery-3.jpg" alt="Premium Haircut and Blow Dry Styling">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Classic Look</span>
+                        <h4>Official Style</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery-4.jpg" alt="Look Salon Premium Interior Design">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Salon Vibe</span>
+                        <h4>Luxury Ambience</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP-BY-STEP INTERACTIVE BOOKING WIZARD -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <span class="badge"><i class="fa-brands fa-whatsapp"></i> Easy WhatsApp Booking</span>
+                    <h2>Gharbaslye Slot Book Kara!</h2>
+                    <p>Phone karaychi garaj nahi. 3 simple steps madhe tumchi service select kara, date ani time nivda ani direct WhatsApp var booking confirm kara.</p>
+                    <ul class="booking-features">
+                        <li><i class="fa-solid fa-check"></i> Advance paise denyachi garaj nahi</li>
+                        <li><i class="fa-solid fa-check"></i> Direct WhatsApp var confirm hoil</li>
+                        <li><i class="fa-solid fa-check"></i> Kadhihi changes karu shakto</li>
+                    </ul>
+                </div>
+
+                <div class="booking-wizard" id="bookingWizard">
+                    <!-- Progress bar -->
+                    <div class="wizard-progress">
+                        <div class="progress-step active" data-step="1">
+                            <span class="step-num">1</span>
+                            <span class="step-title">Service Select</span>
+                        </div>
+                        <div class="progress-step" data-step="2">
+                            <span class="step-num">2</span>
+                            <span class="step-title">Date & Time</span>
+                        </div>
+                        <div class="progress-step" data-step="3">
+                            <span class="step-num">3</span>
+                            <span class="step-title">Contact Info</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 1: Select Services -->
+                    <div class="wizard-panel active" data-panel="1">
+                        <h3>Service Select Kara</h3>
+                        <p class="panel-subtitle">Tumhala havi asleli service select kara:</p>
+                        <div class="booking-services-list">
+                            <label class="booking-service-card">
+                                <input type="checkbox" name="services" value="Classic Haircut (₹300)" data-price="300">
+                                <div class="card-content">
+                                    <div class="card-header">
+                                        <span class="service-name">Haircut (केस कापणे)</span>
+                                        <span class="service-cost">₹300</span>
+                                    </div>
+                                    <span class="service-duration"><i class="fa-regular fa-clock"></i> 45 mins</span>
+                                </div>
+                            </label>
+
+                            <label class="booking-service-card">
+                                <input type="checkbox" name="services" value="Royal Beard Trim (₹200)" data-price="200">
+                                <div class="card-content">
+                                    <div class="card-header">
+                                        <span class="service-name">Beard Style (दाढी शेप)</span>
+                                        <span class="service-cost">₹200</span>
+                                    </div>
+                                    <span class="service-duration"><i class="fa-regular fa-clock"></i> 30 mins</span>
+                                </div>
+                            </label>
+
+                            <label class="booking-service-card">
+                                <input type="checkbox" name="services" value="Luxury Hair Spa (₹600)" data-price="600">
+                                <div class="card-content">
+                                    <div class="card-header">
+                                        <span class="service-name">Hair Spa (हेअर स्पा)</span>
+                                        <span class="service-cost">₹600</span>
+                                    </div>
+                                    <span class="service-duration"><i class="fa-regular fa-clock"></i> 60 mins</span>
+                                </div>
+                            </label>
+
+                            <label class="booking-service-card">
+                                <input type="checkbox" name="services" value="Charcoal Facial (₹500)" data-price="500">
+                                <div class="card-content">
+                                    <div class="card-header">
+                                        <span class="service-name">Facial (फेशिअल)</span>
+                                        <span class="service-cost">₹500</span>
+                                    </div>
+                                    <span class="service-duration"><i class="fa-regular fa-clock"></i> 40 mins</span>
+                                </div>
+                            </label>
+
+                            <label class="booking-service-card">
+                                <input type="checkbox" name="services" value="Royal Grooming Package (₹1200)" data-price="1200">
+                                <div class="card-content">
+                                    <div class="card-header">
+                                        <span class="service-name">Full Royal Package</span>
+                                        <span class="service-cost">₹1200</span>
+                                    </div>
+                                    <span class="service-duration"><i class="fa-regular fa-clock"></i> 120 mins</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="wizard-footer">
+                            <div class="booking-summary-preview">
+                                <span>Total Estimated Bill:</span>
+                                <strong id="totalPriceDisplay">₹0</strong>
+                            </div>
+                            <button type="button" class="btn-primary next-step" disabled>
+                                <span>Pudhe Jaa (Next)</span>
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Date & Time -->
+                    <div class="wizard-panel" data-panel="2">
+                        <h3>Date ani Time select kara</h3>
+                        <p class="panel-subtitle">Tumhala havi ti date ani time select kara:</p>
+                        
+                        <div class="datetime-selectors">
+                            <div class="input-group">
+                                <label for="bookingDate"><i class="fa-regular fa-calendar"></i> Date Select Kara</label>
+                                <input type="date" id="bookingDate" required>
+                            </div>
+
+                            <label class="input-label-spacing"><i class="fa-regular fa-clock"></i> Time Slot Select Kara</label>
+                            <div class="time-slots-grid">
+                                <button type="button" class="time-slot" data-time="09:00 AM">Sakaley 9:00</button>
+                                <button type="button" class="time-slot" data-time="10:30 AM">Sakaley 10:30</button>
+                                <button type="button" class="time-slot" data-time="12:00 PM">Duparey 12:00</button>
+                                <button type="button" class="time-slot" data-time="01:30 PM">Duparey 1:30</button>
+                                <button type="button" class="time-slot" data-time="03:00 PM">Duparey 3:00</button>
+                                <button type="button" class="time-slot" data-time="04:30 PM">Duparey 4:30</button>
+                                <button type="button" class="time-slot" data-time="06:00 PM">Sandhyakaley 6:00</button>
+                                <button type="button" class="time-slot" data-time="07:30 PM">Sandhyakaley 7:30</button>
+                            </div>
+                        </div>
+
+                        <div class="wizard-footer">
+                            <button type="button" class="btn-secondary prev-step">Magey (Back)</button>
+                            <button type="button" class="btn-primary next-step" id="dateNextBtn" disabled>
+                                <span>Pudhe Jaa (Next)</span>
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Contact details & submit -->
+                    <div class="wizard-panel" data-panel="3">
+                        <h3>Tumchi Mahiti (Contact Info)</h3>
+                        <p class="panel-subtitle">Gharchey details bharun booking complete kara:</p>
+
+                        <div class="form-inputs">
+                            <div class="input-group">
+                                <label for="bookingName">Tumche Full Name (नाव लिहा)</label>
+                                <input type="text" id="bookingName" placeholder="Write name here" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="bookingPhone">Mobile Number (मोबाईल नंबर)</label>
+                                <input type="tel" id="bookingPhone" placeholder="Write number here" required>
+                            </div>
+                        </div>
+
+                        <div class="booking-summary-final">
+                            <h4>Booking Summary</h4>
+                            <p><strong>Selected Services:</strong> <span id="summaryServices">-</span></p>
+                            <p><strong>Date & Time:</strong> <span id="summaryDateTime">-</span></p>
+                            <p><strong>Total Bill:</strong> <span id="summaryTotal">-</span></p>
+                        </div>
+
+                        <div class="wizard-footer">
+                            <button type="button" class="btn-secondary prev-step">Magey (Back)</button>
+                            <button type="button" class="btn-whatsapp" id="bookWhatsAppBtn">
+                                <span>WhatsApp var Book Kara</span>
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Reviews</span>
+                <h2 class="section-title">Customers Cha Anubhav</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Sangli district madhil saglyat bhari salon! Staff khup respectful ahe ani salon ekdum VIP feel detey. Royal package best ahe."</p>
+                    <div class="reviewer">
+                        <strong>Prasad Patil</strong>
+                        <span>Regular Client</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Ekdum changla haircut ani perfect shape beard krun milali. Website varun booking karney khup simple ahe. WhatsApp message varun lagpat slot fix zala."</p>
+                    <div class="reviewer">
+                        <strong>Vinit Kamble</strong>
+                        <span>Business Client</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT DETAILS & MAP -->
+    <section class="contact-section" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info-block">
+                <span class="section-subtitle">Contact Us</span>
+                <h2>Patta ani Mobile Info</h2>
+                <div class="header-line left-align"></div>
+                <p>Directly salon var yetil tri chalel, pan WhatsApp var slot book krun aalyas waiting cha tras honar nahi.</p>
+
+                <div class="info-list">
+                    <div class="info-item">
+                        <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
+                        <div class="info-text">
+                            <strong>Salon cha Address (Patta)</strong>
+                            <p>Yedenipani, Sangli, Maharashtra, India</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon"><i class="fa-solid fa-phone"></i></span>
+                        <div class="info-text">
+                            <strong>Mobile Number</strong>
+                            <p>+91 89561 60337</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon"><i class="fa-brands fa-instagram"></i></span>
+                        <div class="info-text">
+                            <strong>Instagram ID</strong>
+                            <p><a href="https://www.instagram.com/looks_salon_04?igsh=MTY0aXN3Z2g5YjV3dQ==" target="_blank">@look_salon_04</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-cta-block">
+                <div class="cta-inner">
+                    <h3>New look sathi ready ahat?</h3>
+                    <p>Aajach aplaya chair book kara. Waiting kraychi garaj nahi.</p>
+                    <a href="#booking" class="btn-primary">Booking Start Kara <i class="fa-solid fa-calendar-days"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <span class="footer-brand">LOOK SALON</span>
+                <p>Men's premium grooming salon. Look Smart, Feel Confident always.</p>
+            </div>
+            <div class="footer-hours">
+                <h4>Salon Chi Time (Working Hours)</h4>
+                <p>Monday - Sunday: Sakaley 9:00 to Ratrey 9:00</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Look Salon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PULSING FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/918956160337" class="whatsapp-float-btn" target="_blank" aria-label="WhatsApp Chat">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-float-tooltip">Appointment Ghya</span>
+    </a>
+
+    <!-- INTERACTIVITY SCRIPT -->
+    <script src="script.js"></script>
+</body>
+
+</html>
